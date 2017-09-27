@@ -7,6 +7,6 @@ An open source technology built on open source technologies, **Fujion** allows y
 
 | Releases | | | |
 | ------- | :-----: |:-----: |:-----: | --------- |
-| 1.0.8          | [Javadoc](https://fujion.github.io/assets/1.0/javadoc/) | [GitHub](https://github.com/fujion/fujion-framework/tree/1.0.8) | [Maven](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.fujion%22%20AND%20v%3A%221.0.8%22) | Developer Guide Under Construction
+| 1.0.8          | [Javadoc](https://fujion.github.io/assets/1.0/javadoc/) | [GitHub](https://github.com/fujion/fujion-framework/tree/1.0.8) | [Maven (http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.fujion%22%20AND%20v%3A%221.0.8%22) | Developer Guide Under Construction
 | 1.1.0-SNAPSHOT | [Javadoc](https://fujion.github.io/assets/1.1/javadoc/) | [GitHub](https://github.com/fujion/fujion-framework/tree/master) | [Maven](https://oss.sonatype.org/content/repositories/snapshots/org/fujion/)
 
