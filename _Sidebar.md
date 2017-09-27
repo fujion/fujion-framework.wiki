@@ -7,4 +7,5 @@
 [[Introduction]]
 
 ## Development
-[Javadoc](https://fujion.github.io/assets/1.0/javadoc)
+[Javadoc 1.0.x](https://fujion.github.io/assets/1.0/javadoc)
+[Javadoc 1.1.x](https://fujion.github.io/assets/1.1/javadoc)
