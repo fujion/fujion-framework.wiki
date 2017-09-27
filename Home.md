@@ -3,7 +3,7 @@
 # Welcome to the Fujion Framework wiki!
 
 ## Current Release: 
-1.0.7
+1.0.8
 
 ## Documentation
 * [Javadoc](https://fujion.github.io/assets/1.0/javadoc/)
